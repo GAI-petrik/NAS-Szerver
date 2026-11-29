@@ -1,0 +1,4 @@
+A Windows Intéző címsorába a következőtt írjuk:
+\\localhost\NAS
+
+Ezzel elérve a helyi NAS-unkat
