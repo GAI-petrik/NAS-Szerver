@@ -1,0 +1,9 @@
+csinálunk egy új fáljt a windows felhasználói mappábankban aminek a neve:
+.wslconfig
+
+Ennek a fáljnak tartalma:
+[wsl2]
+networkingMode=mirrored
+
+ezekután újra inditjuk a wsl-t:
+wsl --shutdown
