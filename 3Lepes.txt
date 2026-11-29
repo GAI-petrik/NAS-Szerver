@@ -1,0 +1,3 @@
+megosztott könytár létrehozása:
+sudo mkdir -p /srv/nas
+sudo chmod 777 /srv/nas
