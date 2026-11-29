@@ -1,0 +1,8 @@
+NAS-felhasználó létrehozása:
+sudo adduser nasuser
+
+Samba-jelszó beállítása:
+sudo smbpasswd -a nasuser
+
+Jogosultságok megadása:
+sudo chown -R nasuser:nasuser /srv/nas
