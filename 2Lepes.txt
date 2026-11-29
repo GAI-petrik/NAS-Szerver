@@ -1,0 +1,2 @@
+Samba telepítése:
+sudo apt install samba -y
